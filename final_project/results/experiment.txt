@@ -1,0 +1,6 @@
+﻿image_embeddings 4.12575900554657e-07
+text_embeddings 2.7567148208618164e-07
+panda 0.7577353715896606 top caption In Chengdu, Finding Peace in Parks and Heat in Cuisine
+panda 0.5259817242622375 top caption Using the Airbnb Model to Protect the Environment
+max difference 0.2035202980041504
+asymmetric example PASS
